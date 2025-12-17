@@ -1,0 +1,98 @@
+body{
+    background-image: url('../images/websiteimg1.webp');
+    background-size: cover;
+}
+header{
+    background-color: black;
+    height: 80px;
+}
+#logo{
+    margin-left: 5;
+    margin-top: 5px;
+    margin-bottom: 15px;
+}
+.navigation{
+    float: right;
+    margin-top: 30px;
+    margin-right: 15px;
+}
+.navigation a{font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-decoration: none;
+    color: white; 
+    border: 1px solid white;
+    padding: 10px;
+    margin: 10px;
+}
+.navigation a:hover{
+    background-color: teal;
+    color: black;
+}
+.side{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: white;
+    margin: 100px;
+    width: 50%;
+    float: left;
+}
+.side h3{
+    margin-bottom: 15px;
+}
+.side li{
+     list-style-type: disc;
+     padding: 10px;
+}
+/* Form styling */
+.mylogin{
+    float: right;
+    border: 1px solid red;
+    margin-top: 60px;
+    margin-right: 20px;
+    background-color: beige;
+    padding: 30px;
+    height: 20em;
+    width: 20%;
+}
+.mylogin h2{
+    text-align: center;
+}
+#logg{
+    background-color: dodgerblue;
+    color: white;
+    width: 100%;
+    height: 2.5em;
+}
+.container{
+    margin-top:35%;
+    margin-left: 60px;
+}
+.P-block{
+    border: 3px solid white;
+    padding: 1.5%;
+    width: 20%;
+    
+    float: left;
+    height: 20em;
+    margin-left: 6px;
+    background-color: beige;
+}
+.P-block h4{
+    text-align: center;
+}
+.P-block p{
+    text-align: justify;
+}
+
+.P-block a{
+    text-decoration: none;
+    color: red;
+}
+footer{
+    
+    background-color: black;
+    color:white;
+    text-align: center;
+    margin-top: 65%;
+    height: 2em;
+    padding-top: 3px;
+}
+
